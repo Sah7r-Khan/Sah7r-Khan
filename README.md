@@ -28,7 +28,7 @@ Practical desktop tools, Android/ADB utilities, telecom analytics and automation
 | [S7R-d cdr-intel](https://github.com/Sah7r-Khan/S7R-d-cdr-intel) | Call-record analytics: Postgres, Neo4j call graph, anomaly and risk scoring, API-key protected FastAPI service | Python, FastAPI, Neo4j |
 | [S7R-d PHONE-PC](https://github.com/Sah7r-Khan/S7R-d-PHONE-PC) | Use a Bluetooth-paired phone's calls, SMS, contacts and data from a laptop | Python, Flask, React |
 | [S7R-d Doc-Organizer](https://github.com/Sah7r-Khan/S7R-d-Doc-Organizer) | Smart document organizer for legal and office work: Year/Month/Date filing, OCR lab, document repair | TypeScript, React, Express |
-| [S7R-d Shopping Mall](https://github.com/Sah7r-Khan/S7R-d-Shopping-Mall) | Static multi-brand storefront on Shopify | HTML, CSS, JavaScript |
+| [S7R-d Shopping Mall](https://github.com/Sah7r-Khan/S7R-d-Shopping-Mall) | Modular no-build Shopify storefront: live catalog sync, cart drawer, checkout handoff | HTML, CSS, JavaScript |
 | [S7R-d Theme](https://github.com/Sah7r-Khan/S7R-d-Theme-) | Local-first Windows 10/11 theme pack and live customization studio | PowerShell |
 | [S7R-d Launcher](https://github.com/S7R-d-Mobile/S7R-d-Launcher) | Android system launcher | Kotlin |
 | [php-ai](https://github.com/Sah7r-Khan/php-ai) | PHP library for Claude and OpenAI behind one interface (fork) | PHP |
