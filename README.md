@@ -1,11 +1,15 @@
-# Saghir Ahmad
+<h1 align="center">Saghir Ahmad</h1>
 
-**Software Developer in Peshawar, Pakistan**
+<p align="center"><b>Software Developer · Peshawar, Pakistan</b></p>
 
+<p align="center">
 I build practical desktop tools, automation systems, and Android/ADB utilities that make everyday workflows faster and more accessible.
+</p>
 
-[![GitHub followers](https://img.shields.io/github/followers/Sah7r-Khan?style=for-the-badge&logo=github&label=Followers)](https://github.com/Sah7r-Khan)
-[![Profile views](https://komarev.com/ghpvc/?username=Sah7r-Khan&style=for-the-badge&color=0e75b6)](https://github.com/Sah7r-Khan)
+<p align="center">
+  <a href="https://github.com/Sah7r-Khan?tab=followers"><img src="https://img.shields.io/github/followers/Sah7r-Khan?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" /></a>
+  <a href="https://github.com/Sah7r-Khan?tab=repositories"><img src="https://img.shields.io/badge/Repositories-view-0e75b6?style=for-the-badge&logo=github" alt="Repositories" /></a>
+</p>
 
 ## What I build
 
@@ -19,20 +23,20 @@ I build practical desktop tools, automation systems, and Android/ADB utilities t
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [S7R-d PPS](https://github.com/Sah7r-Khan/S7R-d-PPS) | Phone-to-PC control center for ADB, mirroring, device management, and firmware workflows | PowerShell, Python |
-| [S7R-d Theme](https://github.com/Sah7r-Khan/S7R-d-Theme-) | Windows desktop customization theme project | PowerShell |
-| [php-ai](https://github.com/Sah7r-Khan/php-ai) | PHP library for working with Claude and OpenAI through a shared interface | PHP |
+| [S7R-d PPS](https://github.com/Sah7r-Khan/S7R-d-PPS) | Phone, PC and screen control center: ADB, mirroring, device and firmware tools | PowerShell, Python |
+| [S7R-d Theme](https://github.com/Sah7r-Khan/S7R-d-Theme-) | Local-first Windows 10/11 theme pack and live customization studio | PowerShell |
+| [S7R-d Launcher](https://github.com/S7R-d-Mobile/S7R-d-Launcher) | Android system launcher | Kotlin |
+| [php-ai](https://github.com/Sah7r-Khan/php-ai) | PHP library for working with Claude and OpenAI through a shared interface (fork) | PHP |
 
 ## Technology
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
 ## GitHub activity
 
@@ -41,6 +45,6 @@ I build practical desktop tools, automation systems, and Android/ADB utilities t
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sah7r-Khan&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/Sah7r-Khan">Explore my repositories</a>
-</p>
+## Contact
+
+Email: [sgramdkhn@gmail.com](mailto:sgramdkhn@gmail.com)
