@@ -1,6 +1,6 @@
-<h1 align="center">Saghir Ahmad</h1>
+<h1 align="center">S7R-d [Built Different]</h1>
 
-<p align="center"><b>Software Developer · Peshawar, Pakistan</b></p>
+<p align="center"><b>Saghir Ahmad · Software Developer · Peshawar, Pakistan</b></p>
 
 <p align="center">
 I build practical desktop tools, automation systems, and Android/ADB utilities that make everyday workflows faster and more accessible.
@@ -8,7 +8,7 @@ I build practical desktop tools, automation systems, and Android/ADB utilities t
 
 <p align="center">
   <a href="https://github.com/Sah7r-Khan?tab=followers"><img src="https://img.shields.io/github/followers/Sah7r-Khan?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" /></a>
-  <a href="https://github.com/Sah7r-Khan?tab=repositories"><img src="https://img.shields.io/badge/Repositories-view-0e75b6?style=for-the-badge&logo=github" alt="Repositories" /></a>
+  <a href="https://github.com/Sah7r-Khan?tab=repositories"><img src="https://img.shields.io/badge/S7R--d-Built%20Different-0e75b6?style=for-the-badge" alt="S7R-d Built Different" /></a>
 </p>
 
 ## What I build
@@ -19,7 +19,7 @@ I build practical desktop tools, automation systems, and Android/ADB utilities t
 - AI integrations and developer utilities
 - Open-source software for practical workflows
 
-## Featured projects
+## The S7R-d lineup
 
 | Project | Description | Stack |
 | --- | --- | --- |
