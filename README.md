@@ -11,6 +11,7 @@
 <a href="mailto:sgramdkhn@gmail.com"><img src="https://img.shields.io/badge/Email-sgramdkhn%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <p>
+<a href="#about-me">About</a> ·
 <a href="#featured-projects">Projects</a> ·
 <a href="#what-i-build">Focus</a> ·
 <a href="#tech-stack">Stack</a> ·
@@ -21,6 +22,26 @@
 </div>
 
 ---
+
+## About me
+
+I'm **Saghir Ahmad**, a software developer based in **Peshawar, Pakistan**. I build practical tools that remove repetitive work: desktop apps, Android and ADB utilities, telecom analytics, and Windows automation.
+
+My day-to-day work is around document services at **Peshawar Legal Documentation Services (PLDS)**, which is why a lot of what I build is about organizing, repairing and processing documents and records quickly and safely.
+
+**What I care about**
+
+- Tools that solve a real, everyday problem and are simple to run
+- Honest documentation: every repo says what is tested and what is not
+- Safe defaults: API keys, dry runs, and never touching the original file
+
+**Currently working on**
+
+- Growing the S7R-d PPS phone and PC control center
+- Telecom analytics in `cdr-intel` and `cdr-enterprise`
+- Testing the Script-Doctor PowerShell tool on real scripts
+
+**Brand:** everything I publish carries the **S7R-d [Built Different]** name.
 
 ## Featured projects
 
