@@ -1,7 +1,7 @@
 # S7R-d [Built Different] — Brand
 
-The brand system for everything published under the **S7R-d [Built Different]** name
-by Saghir Ahmad.
+The brand system for everything published under the **S7R-d [Built Different]**
+name by Saghir Ahmad.
 
 ## Essence
 
@@ -15,11 +15,10 @@ by Saghir Ahmad.
 
 | File | What it covers |
 | --- | --- |
-| [palette.md](./palette.md) | Colour tokens and usage |
-| [colors/palette.md](./colors/palette.md) | Same tokens, with contrast notes |
+| [palette.md](./palette.md) | Colour tokens, contrast pairings, usage |
 | [typography.md](./typography.md) | Typefaces and scale |
-| [branding.md](./branding.md) · [guidelines/branding.md](./guidelines/branding.md) | Voice, do / don't |
-| [logo/concept.md](./logo/concept.md) · [logo-guidelines.md](./logo-guidelines.md) | Mark, wordmark, clear space |
+| [branding.md](./branding.md) | Voice, do / don't, layout checklist |
+| [logo-guidelines.md](./logo-guidelines.md) | Mark, lockups, clear space, misuse |
 
 ## Assets
 
