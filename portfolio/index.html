@@ -37,7 +37,18 @@
   <header class="nav" id="nav">
     <div class="nav__inner">
       <a class="brand" href="#top" aria-label="S7R-d — Built Different, home">
-        <img class="brand__logo" src="../assets/logo/brand-logo.png" alt="S7R-d [Built Different]" width="570" height="274" />
+        <svg class="brand__logo" viewBox="0 0 268 72" role="img" aria-label="S7R-d [Built Different]">
+          <defs>
+            <linearGradient id="bGrad" x1="0" y1="0" x2="268" y2="72" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="var(--accent)"/>
+              <stop offset=".55" stop-color="var(--accent-2)"/>
+              <stop offset="1" stop-color="var(--purple)"/>
+            </linearGradient>
+          </defs>
+          <path d="M40 4 L16 40 H28 L24 68 L52 28 H38 L46 4 Z" fill="url(#bGrad)"/>
+          <text x="74" y="46" font-family="'Space Grotesk','Segoe UI',sans-serif" font-size="42" font-weight="700" fill="url(#bGrad)" letter-spacing="1">S7R-d</text>
+          <text x="76" y="66" font-family="'JetBrains Mono',monospace" font-size="12.5" letter-spacing="5" fill="var(--muted)">BUILT DIFFERENT</text>
+        </svg>
       </a>
 
       <nav class="nav__links" id="navLinks" aria-label="Primary">
@@ -179,7 +190,20 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <a class="brand brand--sm" href="#top" aria-label="S7R-d home"><img class="brand__logo" src="../assets/logo/brand-logo.png" alt="S7R-d [Built Different]" width="570" height="274" /></a>
+      <a class="brand brand--sm" href="#top" aria-label="S7R-d home">
+        <svg class="brand__logo" viewBox="0 0 268 72" role="img" aria-label="S7R-d [Built Different]">
+          <defs>
+            <linearGradient id="bGrad2" x1="0" y1="0" x2="268" y2="72" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="var(--accent)"/>
+              <stop offset=".55" stop-color="var(--accent-2)"/>
+              <stop offset="1" stop-color="var(--purple)"/>
+            </linearGradient>
+          </defs>
+          <path d="M40 4 L16 40 H28 L24 68 L52 28 H38 L46 4 Z" fill="url(#bGrad2)"/>
+          <text x="74" y="46" font-family="'Space Grotesk','Segoe UI',sans-serif" font-size="42" font-weight="700" fill="url(#bGrad2)" letter-spacing="1">S7R-d</text>
+          <text x="76" y="66" font-family="'JetBrains Mono',monospace" font-size="12.5" letter-spacing="5" fill="var(--muted)">BUILT DIFFERENT</text>
+        </svg>
+      </a>
       <p>© <span id="year">2026</span> Saghir Ahmad. All rights reserved.</p>
     </div>
   </footer>
