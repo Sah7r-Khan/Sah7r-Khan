@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="S7R-d banner">
+  <defs>
+    <linearGradient id="accentLight" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E91E8C"/>
+      <stop offset="1" stop-color="#9D2FE8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="#F8F4FC"/>
+  <rect y="316" width="1280" height="4" fill="url(#accentLight)"/>
+  <g transform="translate(80,96)">
+    <rect x="0" y="0" width="88" height="88" rx="22" fill="url(#accentLight)"/>
+    <path d="M66 28 H38 l-6 15 h19 l-13 23 h9 l18 -29 H46 l3 -9 z" fill="#FFFFFF"/>
+  </g>
+  <text x="196" y="150" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="58" font-weight="700" fill="#0F0615">S7R-d <tspan fill="url(#accentLight)">[Built Different]</tspan></text>
+  <text x="198" y="196" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="24" fill="#564670">Saghir Ahmad — Software Developer · Peshawar, Pakistan</text>
+  <text x="198" y="232" font-family="'JetBrains Mono','Consolas',monospace" font-size="17" fill="#6B5A75" letter-spacing="1">Android &amp; ADB · Telecom analytics · Windows automation</text>
+</svg>

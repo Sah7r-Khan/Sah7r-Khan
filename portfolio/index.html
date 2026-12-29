@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saghir Ahmad — S7R-d [Built Different]</title>
+  <meta name="description" content="Saghir Ahmad (S7R-d) — software developer in Peshawar, Pakistan. Android & ADB tooling, telecom/CDR analytics, Windows automation and document workflows." />
+  <meta name="author" content="Saghir Ahmad" />
+  <meta name="theme-color" content="#0F0615" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Saghir Ahmad — S7R-d [Built Different]" />
+  <meta property="og:description" content="Android & ADB tooling, telecom analytics, Windows automation and document workflows." />
+  <meta property="og:image" content="../assets/banner/banner-dark.svg" />
+
+  <link rel="icon" type="image/svg+xml" href="../assets/logo/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="S7R-d home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="32" height="32">
+            <defs>
+              <linearGradient id="navGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#E91E8C"/><stop offset="1" stop-color="#9D2FE8"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#navGrad)"/>
+            <path d="M41 19 H24 l-4 10 h13 l-9 16 h6 l12 -20 H29 l2 -6 z" fill="#0F0615"/>
+          </svg>
+        </span>
+        <span class="brand__text">S7R-d<small>[Built Different]</small></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#focus">Focus</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle colour theme" aria-pressed="false">
+          <span class="theme-toggle__icon" aria-hidden="true">◐</span>
+        </button>
+        <a class="btn btn--sm" href="https://github.com/Sah7r-Khan" target="_blank" rel="noopener">GitHub</a>
+        <button class="nav__burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Software Developer · Peshawar, Pakistan</p>
+        <h1 class="hero__title">
+          I build <span class="grad">practical tools</span><br />that remove repetitive work.
+        </h1>
+        <p class="hero__lead">
+          I'm <strong>Saghir Ahmad</strong> — desktop apps, Android &amp; ADB utilities,
+          telecom analytics and Windows automation, under the <span class="nowrap">S7R-d [Built Different]</span> name.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#projects">View projects</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+        <ul class="hero__stats" id="heroStats" aria-label="At a glance">
+          <li><strong data-count="10">10</strong><span>Public projects</span></li>
+          <li><strong data-count="6">6</strong><span>Languages shipped</span></li>
+          <li><strong data-count="5">5</strong><span>Focus areas</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">01 — About</span>
+          <h2 class="section__title">What I care about</h2>
+        </div>
+        <div class="about">
+          <div class="about__lead">
+            <p>
+              My day-to-day work is around document services at
+              <strong>Peshawar Legal Documentation Services (PLDS)</strong>, so a lot of what I
+              build is about organizing, repairing and processing records quickly and safely.
+            </p>
+            <p>Everything I publish carries the <strong>S7R-d [Built Different]</strong> name.</p>
+          </div>
+          <ul class="about__cards">
+            <li>
+              <h3>Real problems</h3>
+              <p>Tools that solve an everyday problem and are simple to run.</p>
+            </li>
+            <li>
+              <h3>Honest docs</h3>
+              <p>Every repo says what is tested and what is not.</p>
+            </li>
+            <li>
+              <h3>Safe defaults</h3>
+              <p>API keys, dry runs, and never touching the original file.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">02 — Work</span>
+          <h2 class="section__title">Featured projects</h2>
+          <p class="section__sub">Pulled from my public repositories. Pick a focus to filter.</p>
+        </div>
+
+        <div class="filters" id="filters" role="tablist" aria-label="Filter projects by focus"></div>
+        <div class="projects" id="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Focus -->
+    <section class="section" id="focus">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">03 — Focus</span>
+          <h2 class="section__title">What I build</h2>
+        </div>
+        <div class="focus" id="focus-grid"></div>
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section class="section section--alt" id="stack">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__tag">04 — Stack</span>
+          <h2 class="section__title">Tech stack</h2>
+        </div>
+        <div class="stack" id="stack-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <div class="section__head">
+          <span class="section__tag">05 — Contact</span>
+          <h2 class="section__title">Let's build something</h2>
+          <p class="section__sub">
+            Open to collaboration on Android tooling, telecom analytics and Windows automation.
+          </p>
+        </div>
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="mailto:sgramdkhn@gmail.com">Email me</a>
+          <a class="btn btn--ghost" href="https://github.com/Sah7r-Khan" target="_blank" rel="noopener">GitHub profile</a>
+        </div>
+        <p class="contact__meta">sgramdkhn@gmail.com · Peshawar, Pakistan</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="brand brand--sm">
+        <span class="brand__text">S7R-d<small>[Built Different]</small></span>
+      </span>
+      <p>© <span id="year">2026</span> Saghir Ahmad. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

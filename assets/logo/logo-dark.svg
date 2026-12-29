@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 96" role="img" aria-label="S7R-d logo (for dark backgrounds)">
+  <defs>
+    <linearGradient id="ldIcon" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E91E8C"/>
+      <stop offset="1" stop-color="#9D2FE8"/>
+    </linearGradient>
+    <linearGradient id="ldText" x1="104" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E91E8C"/>
+      <stop offset="1" stop-color="#B565FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="80" height="80" rx="20" fill="url(#ldIcon)"/>
+  <path d="M60 26 H35 l-5 13 h17 l-12 21 h8 l16 -26 H42 l3 -8 z" fill="#0F0615"/>
+  <text x="104" y="52" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" fill="url(#ldText)" letter-spacing="1">S7R-d</text>
+  <text x="106" y="78" font-family="'JetBrains Mono','Consolas',monospace" font-size="15" font-weight="500" fill="#A89CB5" letter-spacing="3">[ BUILT DIFFERENT ]</text>
+</svg>
