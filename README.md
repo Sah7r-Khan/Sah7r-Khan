@@ -7,7 +7,7 @@
 <p>Phone, PC and telecom-analytics tooling: ADB and screen control, call-record intelligence, and Windows automation.</p>
 
 <a href="https://github.com/Sah7r-Khan?tab=followers"><img src="https://img.shields.io/github/followers/Sah7r-Khan?style=for-the-badge&logo=github&label=Followers&color=0e75b6" alt="Followers" /></a>
-<a href="https://github.com/Sah7r-Khan?tab=repositories"><img src="https://img.shields.io/badge/Public%20repos-11-0e75b6?style=for-the-badge&logo=github" alt="Public repos" /></a>
+<a href="https://github.com/Sah7r-Khan?tab=repositories"><img src="https://img.shields.io/badge/Public%20repos-12-0e75b6?style=for-the-badge&logo=github" alt="Public repos" /></a>
 <a href="https://wa.me/923119270763"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 <a href="mailto:sgramdkhn@gmail.com"><img src="https://img.shields.io/badge/Email-sgramdkhn%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
