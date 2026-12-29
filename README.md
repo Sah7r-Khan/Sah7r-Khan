@@ -7,7 +7,7 @@
 <p>Phone, PC and telecom-analytics tooling: ADB and screen control, call-record intelligence, and Windows automation.</p>
 
 <a href="https://github.com/Sah7r-Khan?tab=followers"><img src="https://img.shields.io/github/followers/Sah7r-Khan?style=for-the-badge&logo=github&label=Followers&color=0e75b6" alt="Followers" /></a>
-<a href="https://github.com/Sah7r-Khan?tab=repositories"><img src="https://img.shields.io/badge/Public%20repos-10-0e75b6?style=for-the-badge&logo=github" alt="Public repos" /></a>
+<a href="https://github.com/Sah7r-Khan?tab=repositories"><img src="https://img.shields.io/badge/Public%20repos-11-0e75b6?style=for-the-badge&logo=github" alt="Public repos" /></a>
 <a href="mailto:sgramdkhn@gmail.com"><img src="https://img.shields.io/badge/Email-sgramdkhn%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <p>
@@ -149,8 +149,7 @@ Modular no-build Shopify storefront with live catalog sync, a cart drawer and ch
 | [S7R-d Shopping Mall](https://github.com/Sah7r-Khan/S7R-d-Shopping-Mall) | No-build Shopify storefront | HTML, CSS, JavaScript |
 | [S7R-d Theme](https://github.com/Sah7r-Khan/S7R-d-Theme-) | Windows 10/11 theme pack and customization studio | PowerShell |
 | [S7R-d Script-Doctor](https://github.com/Sah7r-Khan/S7R-d-Script-Doctor) | PowerShell script checker and fixer | PowerShell |
-| [S7R-d Launcher](https://github.com/S7R-d-Mobile/S7R-d-Launcher) | Android system launcher | Kotlin |
-| [php-ai](https://github.com/Sah7r-Khan/php-ai) | PHP library for Claude and OpenAI (fork) | PHP |
+| [S7R-d Launcher](https://github.com/Sah7r-Khan/S7R-d-Launcher) | Kotlin Multiplatform app: Android, desktop, iOS, web and Ktor server | Kotlin |
 
 ## GitHub activity
 
