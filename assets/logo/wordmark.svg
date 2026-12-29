@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-label="S7R-d Built Different wordmark">
+  <defs>
+    <linearGradient id="wmGrad" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E91E8C"/>
+      <stop offset="1" stop-color="#B565FF"/>
+    </linearGradient>
+  </defs>
+  <text x="0" y="52" font-family="'Space Grotesk','Segoe UI',Arial,sans-serif" font-size="52" font-weight="700" fill="url(#wmGrad)" letter-spacing="1">S7R-d</text>
+  <text x="2" y="80" font-family="'JetBrains Mono','Consolas',monospace" font-size="18" font-weight="500" fill="#A89CB5" letter-spacing="3">[ BUILT DIFFERENT ]</text>
+</svg>

@@ -1,0 +1,42 @@
+name: Refresh profile stats
+
+on:
+  schedule:
+    - cron: '41 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Update public repo count badge
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          count="$(gh api "users/${{ github.repository_owner }}" --jq '.public_repos')"
+          echo "Public repos: $count"
+          if [ -n "$count" ] && [ "$count" -gt 0 ] 2>/dev/null; then
+            sed -i -E "s/(Public%20repos-)[0-9]+/\1$count/" README.md
+          fi
+
+      - name: Commit if changed
+        run: |
+          if ! git diff --quiet -- README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: refresh public repo count"
+            git push
+          else
+            echo "No change."
+          fi
