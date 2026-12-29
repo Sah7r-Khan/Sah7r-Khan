@@ -8,7 +8,14 @@
 
 <a href="https://github.com/Sah7r-Khan?tab=followers"><img src="https://img.shields.io/github/followers/Sah7r-Khan?style=for-the-badge&logo=github&label=Followers&color=0e75b6" alt="Followers" /></a>
 <a href="https://github.com/Sah7r-Khan?tab=repositories"><img src="https://img.shields.io/badge/Public%20repos-11-0e75b6?style=for-the-badge&logo=github" alt="Public repos" /></a>
+<a href="https://wa.me/923119270763"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 <a href="mailto:sgramdkhn@gmail.com"><img src="https://img.shields.io/badge/Email-sgramdkhn%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+<a href="https://sah7r-khan.github.io/Sah7r-Khan/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20VIEW%20MY%20PORTFOLIO%20%E2%86%92-E91E8C?style=for-the-badge&labelColor=0F0615" alt="View my portfolio" height="42" /></a>
+
+<sub>Live portfolio · projects, stack & contact</sub>
 
 <p>
 <a href="#about-me">About</a> ·
@@ -164,7 +171,10 @@ Modular no-build Shopify storefront with live catalog sync, a cart drawer and ch
 
 Open to collaboration on Android tooling, telecom analytics and Windows automation.
 
-**Email:** [sgramdkhn@gmail.com](mailto:sgramdkhn@gmail.com) · **Location:** Peshawar, Pakistan
+- 🌐 **Portfolio:** [sah7r-khan.github.io/Sah7r-Khan](https://sah7r-khan.github.io/Sah7r-Khan/)
+- 💬 **WhatsApp / Cell:** [+92 311 9270763](https://wa.me/923119270763)
+- ✉️ **Email (Gmail / Microsoft):** [sgramdkhn@gmail.com](mailto:sgramdkhn@gmail.com)
+- 📍 **Location:** Peshawar, Pakistan
 
 <div align="center">
 <sub>S7R-d [Built Different]</sub>
